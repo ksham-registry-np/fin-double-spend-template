@@ -1,0 +1,15 @@
+{
+    "id": "fin-double-spend",
+    "title": "The Koramangala Wallet Crisis",
+    "difficulty": "MEDIUM",
+    "category": "FIN",
+    "description": "Prevent duplicate payment processing in a high-concurrency wallet environment.",
+    "duration": "45m",
+    "tags": [
+        "Node.js",
+        "Database",
+        "Transactions",
+        "FinTech"
+    ],
+    "templateRepo": "https://github.com/ksham-registry-np/fin-double-spend-template"
+}

@@ -1,0 +1,13 @@
+{
+    "name": "koramangala-wallet-crisis",
+    "version": "1.0.0",
+    "description": "Financial Transactional Integrity Challenge",
+    "main": "src/wallet.js",
+    "scripts": {
+        "test": "mocha tests/**/*.test.js"
+    },
+    "devDependencies": {
+        "mocha": "^10.2.0",
+        "chai": "^4.3.10"
+    }
+}
